@@ -56,12 +56,6 @@ instaMsg.send(topic,message,qos,replyHandler,resultHandler,timeout)
 `resultHandler` is a callback for result of subscribe request, it will call with [result](https://github.com/InstaMsg/instamsg-js/wiki#result) passed as parameter.
 
 ***
-## File Operations
-`instaMsg.getFile(clientId, fileName,resultHandler,timeout)` <br/>
-`instaMsg.sendFile(clientId, fileName,resultHandler,timeout)` <br/> 
-`instaMsg.downloadFile(url)` <br/>
-`instaMsg.deleteFile(clientId, fileName,resultHandler,timeout)`
-
 ## Result
 `resultHandler` will return result object, result object contains 4 methods.<br/>
 * **result.failed() :**   return true if request not successfully completed. <br/>
