@@ -27,6 +27,7 @@ where `connectHandler` is callback for connection <br/>
        _enableSsl_ =    true, if ssl is enabled default true <br/>
        _keepAliveTimer_ = 1000,  time to keep request alive in milliseconds. 
 
+ **instaMsg.close() :** to close instamsg connection.
 ### Subscribe to a topic
 
 ````javascript
