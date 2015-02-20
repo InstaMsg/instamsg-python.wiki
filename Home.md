@@ -1,4 +1,4 @@
-# InstaMsg python Client
+# InstaMsg Python Client
 
 ###  Description
 This is a reference guide for InstaMsg IoT messaging cloud service.
