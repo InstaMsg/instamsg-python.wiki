@@ -19,7 +19,7 @@ After registering your client on InstaMsg, just download [instamsg.py](https://g
 now run chat-with-serial.py script using your command prompt.  
 
 ### Setup InstaMsg Chat app
-Follow these instructions to setup InstaMsg Chat app.
+Follow [these](https://github.com/InstaMsg/instamsg-js/wiki/InstaMsg-Chat) instructions to setup InstaMsg Chat app.
 
 ### Start Chat
 
