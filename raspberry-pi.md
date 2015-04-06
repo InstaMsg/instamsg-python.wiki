@@ -1,8 +1,8 @@
 **You can use instamsg-python with raspberry-pi.** <br />
 
-You have to download script from [here](https://github.com/InstaMsg/instamsg-python/blob/master/examples/instamsg-raspberrypi.sh)
+You have to download instamsg-raspberrypi.sh script from [here](https://github.com/InstaMsg/instamsg-python/blob/master/examples/instamsg-raspberrypi.sh)
 
-After download instamsg-raspberrypi.sh change the location of log and python script according to your script location. <br />
+After download instamsg-raspberrypi.sh change the location of log and python script according to your script log and python script location. <br />
 **e.g:** if your python script location is /home/pi/instamsg-app.py <br />
 so change value of SCRIPT_LOCATION =/home/pi/instamsg-app.py
 
