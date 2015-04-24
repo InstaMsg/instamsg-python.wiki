@@ -28,3 +28,6 @@ $ sudo chmod 777 /etc/init.d/instamsg-raspberrypi
 **Now tell your pi to run this script at boot:**  <br />
 $ sudo update-rc.d -f instamsg-raspberrypi start 4 <br />
 (Note: You can safely ignore the "missing LSB tags" warning.)
+
+### Example using InstaMsg in Raspberry Pi
+We are using InstaMsg in [ioeye-raspberrypi](https://github.com/ioEYE/ioeye-raspberrypi/wiki/ioeye-raspberrypi-Guide) project. 
