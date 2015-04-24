@@ -7,7 +7,7 @@ This is a reference guide for InstaMsg IoT messaging cloud service.
 
 ###   Create an InstaMsg account & get API Keys
 
-[create an Instamsg account](https://platform.instamsg.io/signup) and [follow these steps to get](http://instamsg.io/docs/quick-start) your  _`client_id`_ & _`client_secret`_ .
+[create an Instamsg account](https://platform.instamsg.io/signup) and [follow these steps to get](http://instamsg.io/docs/quick-start) your  _`client_id`_ & _`client_auth_token`_ .
 
 
 ###  Import Instamsg Client library
@@ -15,7 +15,7 @@ download it from [here](https://instamsg.io/client/python) and import it in your
 `import instamsg`
 ### Get a new Instamsg instance
 ````javascript
-var instaMsg = instamsg.InstaMsg(client_id,client_secret,
+var instaMsg = instamsg.InstaMsg(client_id,client_auth_token,
 connectHandler,disConnectHandler, oneToOneMessageHandler,options)
                            
 ````
