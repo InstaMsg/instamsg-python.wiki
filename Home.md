@@ -25,7 +25,8 @@ where `connectHandler` is callback for connection <br/>
       `options` is a hash which can contain:<br/>
        _enableSocket_ = true, if Web-Socket is enabled default false <br/>
        _enableSsl_ =    true, if ssl is enabled default true <br/>
-       _keepAliveTimer_ = 1000,  time to keep request alive in milliseconds. 
+       _keepAliveTimer_ = 1000,  time to keep request alive in milliseconds. <br/>
+       _enableLogToServer_ = true, If true, log will be sent to server for troubleshooting.
 
  **instaMsg.close() :** to close instamsg connection.
 ### Subscribe to a topic
